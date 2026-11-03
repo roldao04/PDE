@@ -1,5 +1,8 @@
 # PDE Journal
 
+## Week 8 (2026-11-02 to 2026-11-06)
+- PDE Sprint 2 presentation to the class
+
 ## Week 7 (2026-10-26 to 2026-10-30)
 - Prepare for PDE Sprint 2 presentation
 - Continue reading selected papers from the literature review
