@@ -3,7 +3,7 @@
 ## Week 9 (2026-11-09 to 2026-11-13)
 - Prepare for PDE Sprint 3 presentation
 - Participate in Aveiro Tech Week Hackathon on the Altice Challenge
-- Finnish up the prototype 
+- Finish up the prototype 
 
 ## Week 8 (2026-11-02 to 2026-11-06)
 - Define Architecture for the proposed solution given SoA and literature review findings
@@ -15,7 +15,7 @@
 - Continue reading selected papers from the literature review
 
 ## Week 6 (2026-10-19 to 2026-10-23)
-- Starting exaustive literature review on the 3 Strands of the SoA: ETL/Pipelines, RCA/Lineage, Medical/OMOP
+- Starting exhaustive literature review on the 3 Strands of the SoA: ETL/Pipelines, RCA/Lineage, Medical/OMOP
 - Selecting relevant papers and analysing them
 
 ## Week 5 (2026-10-12 to 2026-10-16)
