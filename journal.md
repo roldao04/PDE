@@ -1,5 +1,15 @@
 # PDE Journal
 
+## Week 9 (2026-11-09 to 2026-11-13)
+- Prepare for PDE Sprint 3 presentation
+- Participate in Aveiro Tech Week Hackathon on the Altice Challenge
+- Finnish up the prototype 
+
+## Week 8 (2026-11-02 to 2026-11-06)
+- Define Architecture for the proposed solution given SoA and literature review findings
+- Start working on a prototype for the solution
+- Enroll in the Aveiro Tech Week Hackathon
+
 ## Week 7 (2026-10-26 to 2026-10-30)
 - Prepare for PDE Sprint 2 presentation
 - Continue reading selected papers from the literature review

@@ -8,3 +8,6 @@
 
 **[Certificate of Attendance](/pde/portofolio-certifications/certificate-of-attendance-joaoroldao.pdf)**
 
+## Hackathons
+### Aveiro Tech Week Hackathon 2026 - Altice Challenge
+- Ongoing
