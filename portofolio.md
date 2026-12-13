@@ -7,6 +7,9 @@
 
 **[Certificate of Attendance](portofolio-certifications/coa-ai-data-science-sustainable-future.pdf)**
 
+### Inside Reasearch Life - What it's Really Like Doing Research RoundTable
+- 
+
 ## Hackathons
 ### Aveiro Tech City Hackathon 2026 - Altice Labs Challenge
 - Participated in the Aveiro Tech Week Hackathon in the Altice Labs Challenge.

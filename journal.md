@@ -1,4 +1,19 @@
 # PDE Journal
+## Week 14 (2026-12-14 to 2026-12-18)
+- Present PDE Sprint 4 to the class
+
+## Week 13 (2026-12-07 to 2026-12-11)
+- Load the Athena OMOP vocabulary into the data lake
+- Request a UMLS licence for the CPT4 concept names
+- Add an OpenRouter option to the agent pilot
+- Prepare for PDE Sprint 4 presentation
+
+## Week 12 (2026-11-30 to 2026-12-04)
+- Download the full MIMIC-IV v3.1 and verify the files
+- Start the MIMIC prototype: typed Parquet, data profile and release rules for a simulated hospital feed
+- Build the date-shifted outbox and the day-by-day feed into DuckLake
+- Participated in AEETUA organised Round Table about Reasearcher Grants and Reasearch Work 
+
 ## Week 11 (2026-11-23 to 2026-11-27)
 - Present PDE Sprint 3 to the class
 - Finish up the prototype 
@@ -14,9 +29,6 @@
 - Present PDE Sprint 2 to the class
 - Define Architecture for the proposed solution given SoA and literature review findings
 - Start working on a prototype for the solution
-
-## Week 8 (2026-11-02 to 2026-11-06)
-- PDE Sprint 2 presentation to the class
 
 ## Week 7 (2026-10-26 to 2026-10-30)
 - Prepare for PDE Sprint 2 presentation
