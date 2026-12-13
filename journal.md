@@ -12,7 +12,7 @@
 - Download the full MIMIC-IV v3.1 and verify the files
 - Start the MIMIC prototype: typed Parquet, data profile and release rules for a simulated hospital feed
 - Build the date-shifted outbox and the day-by-day feed into DuckLake
-- Participated in AEETUA organised Round Table about Reasearcher Grants and Reasearch Work 
+- Speak at the AETTUA round table "Inside Research Life" about researcher grants and research work
 
 ## Week 11 (2026-11-23 to 2026-11-27)
 - Present PDE Sprint 3 to the class
@@ -20,10 +20,10 @@
 
 ## Week 10 (2026-11-16 to 2026-11-20)
 - Prepare for PDE Sprint 3 presentation
-- Participate in Aveiro Tech Week Hackathon on the Altice Challenge (3rd place)
+- Participate in Aveiro Tech City Week Hackathon on the Altice Challenge (3rd place)
 
 ## Week 9 (2026-11-09 to 2026-11-13)
-- Enroll in the Aveiro Tech Week Hackathon
+- Enroll in the Aveiro Tech City Week Hackathon
 
 ## Week 8 (2026-11-02 to 2026-11-06)
 - Present PDE Sprint 2 to the class
